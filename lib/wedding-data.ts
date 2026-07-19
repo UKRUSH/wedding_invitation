@@ -12,9 +12,9 @@ export const wedding = {
 } as const;
 
 export const galleryImages = [
-  "DSC_9232.jpg.jpeg",
+  
   "DSC_9249.jpg.jpeg",
-  "DSC_9304.jpg.jpeg",
+  
   "DSC_9659.jpg.jpeg",
   
   "DSC_9320.jpg.jpeg",
@@ -24,5 +24,5 @@ export const galleryImages = [
   "DSC_9626.jpg.jpeg",
   
   
-  "DSC_9672.jpg.jpeg",
+  
 ].map((filename) => `/image/${filename}`);
